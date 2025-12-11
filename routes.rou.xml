@@ -1,0 +1,22 @@
+<routes>
+    <!-- Vehicle types - simple setup -->
+    <vType id="car" accel="1.0" decel="2.0" sigma="0.3" length="5" maxSpeed="2" color="blue"/>
+    <vType id="ambulance" accel="3.0" decel="4.0" sigma="0.2" length="6" maxSpeed="8" color="red"/>
+
+    <!-- PROFESSOR DEMO - MORE CARS BUT WELL SPACED -->
+    <flow id="flow_main" type="car" begin="0" end="999999" vehsPerHour="12">
+        <route edges="e0"/>
+    </flow>
+    
+    <flow id="flow_return" type="car" begin="0" end="999999" vehsPerHour="12">
+        <route edges="e0"/>
+    </flow>
+    
+    <flow id="flow_extra" type="car" begin="0" end="999999" vehsPerHour="8">
+        <route edges="e0"/>
+    </flow>
+
+    <!-- Emergency vehicle route - SAME AS ALL CARS -->
+    <route id="emergency_route" edges="e0"/>
+
+</routes>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<viewsettings>
+    <scheme name="real world"/>
+    <viewport zoom="100" x="250" y="250"/>
+    <delay value="50"/>
+    <decals/>
+    <lighting/>
+    <vehicles>
+        <vehicle mode="0" exaggeration="2.0" size="3.0" minSize="2.0" name="true"/>
+    </vehicles>
+    <persons/>
+    <junctions>
+        <junction mode="0" drawLinkTLIndex="0" drawLinkJunctionIndex="0" id="false" name="false"/>
+    </junctions>
+    <additionals/>
+    <pois/>
+    <polys/>
+    <legend/>
+    <decals/>
+    <lighting/>
+</viewsettings>
